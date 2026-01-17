@@ -1,0 +1,7 @@
+{
+  "name": "The Manor Barber Gaithersburg",
+  "description": "A premium, modern barbershop experience in Gaithersburg, Maryland, featuring an AI-powered grooming stylist.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
